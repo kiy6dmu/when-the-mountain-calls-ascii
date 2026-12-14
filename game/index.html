@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — The ASCII Roguelike</title>
+<style>
+  body { margin: 0; background: #0b0e16; color: #c7cede;
+         font-family: ui-monospace, Menlo, Consolas, monospace; }
+  main { display: flex; gap: 14px; padding: 12px; align-items: flex-start; }
+  canvas { background: #10131c; border: 2px solid #2a3049; border-radius: 8px; }
+  #panel { white-space: pre-wrap; font-size: 13px; line-height: 1.35;
+           width: 430px; max-height: 772px; overflow: hidden;
+           background: #12172a; border: 2px solid #2a3049; border-radius: 8px;
+           padding: 12px 14px; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="792" height="506"></canvas>
+  <div id="panel">Loading the pass…</div>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
